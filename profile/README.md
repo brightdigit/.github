@@ -11,9 +11,9 @@ We specialize in building apps using Swift and exploring all the new opportuniti
 
 ## Our Lastest Video
 <!-- YOUTUBE-VIDEO:START -->
-### [You&#39;re Better Than AI with Daniel Steinberg (November 9)](http://www.youtube.com/watch?v=bUtRz3FfPLo)
+### [Not Accessible by Default with Rob Whitaker (November 16)](http://www.youtube.com/watch?v=h3d0VQyBbTI)
 
-[![You&#39;re Better Than AI with Daniel Steinberg](http://img.youtube.com/vi/bUtRz3FfPLo/maxresdefault.jpg)](http://www.youtube.com/watch?v=bUtRz3FfPLo "You&#39;re Better Than AI with Daniel Steinberg")
+[![Not Accessible by Default with Rob Whitaker](http://img.youtube.com/vi/h3d0VQyBbTI/maxresdefault.jpg)](http://www.youtube.com/watch?v=h3d0VQyBbTI "Not Accessible by Default with Rob Whitaker")
 <!-- YOUTUBE-VIDEO:END -->
 
 ## We also love helping people learn and grow as developers
