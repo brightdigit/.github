@@ -11,9 +11,9 @@ We specialize in building apps using Swift and exploring all the new opportuniti
 
 ## Our Lastest Video
 <!-- YOUTUBE-VIDEO:START -->
-### [Not Accessible by Default with Rob Whitaker (November 16)](http://www.youtube.com/watch?v=h3d0VQyBbTI)
+### [A Linter on Steroids with Matthaus Woolard (December 22)](http://www.youtube.com/watch?v=luCHrz_r9qU)
 
-[![Not Accessible by Default with Rob Whitaker](http://img.youtube.com/vi/h3d0VQyBbTI/maxresdefault.jpg)](http://www.youtube.com/watch?v=h3d0VQyBbTI "Not Accessible by Default with Rob Whitaker")
+[![A Linter on Steroids with Matthaus Woolard](http://img.youtube.com/vi/luCHrz_r9qU/maxresdefault.jpg)](http://www.youtube.com/watch?v=luCHrz_r9qU "A Linter on Steroids with Matthaus Woolard")
 <!-- YOUTUBE-VIDEO:END -->
 
 ## We also love helping people learn and grow as developers
