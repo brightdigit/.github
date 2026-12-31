@@ -104,11 +104,11 @@ Unlike other apps that capture user health data, there is no need for extra hard
 
 ## Latest Episodes
 <!-- EMPOWERAPPS-SHOW:START -->
+- [The Year AI Killed the Vibe with Alex Ozun](https://share.transistor.fm/s/40ae512a)
 - [A Linter on Steroids with Matthaus Woolard](https://share.transistor.fm/s/b9718a3a)
 - [Not Accessible by Default with Rob Whitaker](https://share.transistor.fm/s/80d65181)
 - [You’re Better Than AI with Daniel Steinberg](https://share.transistor.fm/s/e88255c1)
 - [Do the Wrong Thing Much Faster with Graham Lee](https://share.transistor.fm/s/d34d47ec)
-- [Then 20 Years Later with Georg Tuparev](https://share.transistor.fm/s/78e46ac9)
 <!-- EMPOWERAPPS-SHOW:END -->
 
 
