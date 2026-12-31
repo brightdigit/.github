@@ -11,9 +11,9 @@ We specialize in building apps using Swift and exploring all the new opportuniti
 
 ## Our Lastest Video
 <!-- YOUTUBE-VIDEO:START -->
-### [A Linter on Steroids with Matthaus Woolard (December 22)](http://www.youtube.com/watch?v=luCHrz_r9qU)
+### [The Year AI Killed the Vibe with Alex Ozun (December 31)](http://www.youtube.com/watch?v=oI-P_-Oap-I)
 
-[![A Linter on Steroids with Matthaus Woolard](http://img.youtube.com/vi/luCHrz_r9qU/maxresdefault.jpg)](http://www.youtube.com/watch?v=luCHrz_r9qU "A Linter on Steroids with Matthaus Woolard")
+[![The Year AI Killed the Vibe with Alex Ozun](http://img.youtube.com/vi/oI-P_-Oap-I/maxresdefault.jpg)](http://www.youtube.com/watch?v=oI-P_-Oap-I "The Year AI Killed the Vibe with Alex Ozun")
 <!-- YOUTUBE-VIDEO:END -->
 
 ## We also love helping people learn and grow as developers
